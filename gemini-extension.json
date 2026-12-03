@@ -1,0 +1,12 @@
+{
+  "name": "assured-books",
+  "version": "1.0.2",
+  "description": "Assured Books small-business accounting: profit and loss, cash, receivables, bank transactions, and invoices, bills and expenses with your approval.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "assured-books": {
+      "type": "http",
+      "url": "https://app.assuredbooks.com/api/mcp"
+    }
+  }
+}

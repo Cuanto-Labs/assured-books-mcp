@@ -32,6 +32,14 @@ Then run `/mcp` inside Claude Code and finish the sign-in in your browser.
 
 chatgpt.com/plugins > + > Add custom MCP server. Paste the server URL, choose OAuth, create it, then install and sign in.
 
+### Gemini CLI
+
+```bash
+gemini extensions install https://github.com/Cuanto-Labs/assured-books-mcp
+```
+
+Then run `/mcp auth assured-books` inside Gemini CLI and finish the sign-in in your browser.
+
 ### Cursor, VS Code and other clients
 
 ```json
@@ -80,6 +88,6 @@ Full list with limits: [assuredbooks.com/docs/tools](https://assuredbooks.com/do
 
 ## About this repository
 
-This repository holds the public listing for the hosted server: this README, [`server.json`](server.json) for the MCP Registry, and install notes for agents ([`llms-install.md`](llms-install.md)). The server's source is not public.
+This repository holds the public listing for the hosted server: this README, [`server.json`](server.json) for the MCP Registry, install notes for agents ([`llms-install.md`](llms-install.md)), and a Gemini CLI extension ([`gemini-extension.json`](gemini-extension.json)). The server's source is not public.
 
 Published by Cuanto Labs LLC.
