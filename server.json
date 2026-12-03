@@ -3,7 +3,11 @@
   "name": "com.assuredbooks/assured-books",
   "title": "Assured Books",
   "description": "Small-business accounting: P&L, cash, receivables, bank rows; invoices and bills with approval.",
-  "version": "1.0.1",
+  "repository": {
+    "url": "https://github.com/Cuanto-Labs/assured-books-mcp",
+    "source": "github"
+  },
+  "version": "1.0.2",
   "websiteUrl": "https://assuredbooks.com/docs/connect-ai-apps",
   "icons": [
     {
