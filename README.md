@@ -8,6 +8,7 @@ This is a hosted remote server. There is nothing to install or run.
 
 [![Add to Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/en/install-mcp?name=assured-books&config=eyJ1cmwiOiJodHRwczovL2FwcC5hc3N1cmVkYm9va3MuY29tL2FwaS9tY3AifQ%3D%3D)
 [![Install in VS Code](https://img.shields.io/badge/VS_Code-Install_server-0098FF?style=flat-square&logo=visualstudiocode&logoColor=white)](https://insiders.vscode.dev/redirect/mcp/install?name=assured-books&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A//app.assuredbooks.com/api/mcp%22%7D)
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/cuanto-labs/assured-books-mcp)
 
 | | |
 |---|---|
