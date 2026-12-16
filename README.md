@@ -22,7 +22,7 @@ This is a hosted remote server. There is nothing to install or run.
 
 ### Claude
 
-Customize > Connectors > + Add > Add custom connector. Paste the server URL, select Add, then Connect and sign in to Assured Books.
+Assured Books is in the Claude directory: [add it from the listing](https://claude.ai/directory/connectors/assured-books), then Connect and sign in.
 
 ### Claude Code
 
